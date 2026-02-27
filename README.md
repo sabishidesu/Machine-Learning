@@ -1,5 +1,5 @@
 # Machine-Learning
 
-Hello everyone! this is my first linear regression using Python. I barely used to use Python to manipulate data before, now after talking in numerical class now I get more familiar with the concept of array, matrix operation and how data are relate eachother
+Hello everyone! This is my first linear regression project using Python. I had used Python to manipulate data before, but after taking a numerical methods class, I’ve become more familiar with arrays, matrix operations, and how data relate to each other(MATLAB version).
 
-I'm going to keep my ML journey and beyond to MATLAB and other Python libraries, making cool stuffs!
+I'm going to continue my machine learning journey, exploring MATLAB and other Python libraries, and building cool stuff!
